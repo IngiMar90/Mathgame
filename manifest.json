@@ -1,0 +1,22 @@
+{
+  "name": "Stærðfræðiþjálfun",
+  "short_name": "Stærðfræði",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef3ff",
+  "theme_color": "#1f4ed8",
+  "lang": "is",
+  "description": "PWA stærðfræðiforrit fyrir Chromebook, Windows og spjaldtölvur.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
